@@ -87,16 +87,12 @@ Kết quả ví dụ: precision@2 của đối chứng là **1/2 (50%)** và c�
 - Giả thuyết: CLIP tìm theo mô tả (proposed) tốt hơn lọc metadata (baseline).
 - Tài liệu: Radford et al., arXiv:2103.00020 (2021) và tài liệu CLIP của Hugging Face Transformers.
 
-[Nêu phạm vi, giả thuyết, ít nhất một tài liệu kỹ thuật đáng tin cậy đã đọc và lý do chọn phương pháp.]
-
 ### Dữ liệu và quyền sử dụng (bản đã điền)
 
 - Kho pool: kho-xe-nguoc-chieu-v1 gồm 20 clip clip-01..clip-20, đều role=pool; K=10.
 - Xác định được 4 cảnh scene-01..scene-04 ở clip-01..clip-05; clip-06..clip-20 chưa điền nguồn, giấy phép và group_id, phải bổ sung.
 - Không tách train/dev/test vì đây là bài truy xuất trên pool; chốt kho trước khi tìm.
 - Quyền chưa rõ (review) chỉ chia sẻ link/bằng chứng, không chia sẻ file gốc.
-
-[Nêu lý do chọn dữ liệu, cách chia tập, số mẫu hoặc số cảnh và những giới hạn. Ghi quyền của dữ liệu, nhãn và mô hình nếu dùng. Nếu tự thu dữ liệu, mô tả cách xin đồng ý, bảo vệ người tham gia và giới hạn quyền xem. Ghi rõ nguồn nếu dùng dữ liệu diễn cảnh hoặc mô phỏng.]
 
 ### Cài đặt và chạy lại (bản đã điền)
 
@@ -105,8 +101,6 @@ Kết quả ví dụ: precision@2 của đối chứng là **1/2 (50%)** và c�
 - Ô 3 chứa code colab_day16B_clip.py; Ô 4 chạy main() và in selected.csv.
 - Baseline: điểm đếm từ khóa metadata; Proposed: openai/clip-vit-base-patch32, prompt car driving against traffic on highway, N_FRAMES=8, seed=null.
 - Bước chạy lại khi demo: chạy ô 1→4, tải selected.csv về, kiểm thủ công rồi tính precision@10.
-
-[Ghi phiên bản thư viện, lệnh hoặc thứ tự ô notebook, cấu hình và một bước có thể chạy lại khi demo.]
 
 ### Đối chứng và kết quả (bản đã điền)
 
