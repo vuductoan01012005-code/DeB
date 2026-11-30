@@ -15,8 +15,7 @@
       "seed": null
     },
     "split_rule": "Chốt kho clip trước khi tìm.",
-    "verification_rule": "Xem toàn bộ clip, xác nhận có xe di chuyển ngược hướng với các xe khác trên đường cao tốc trong ít nhất 2 giây.
-",
+    "verification_rule": "Xem toàn bộ clip, xác nhận có xe di chuyển ngược hướng với các xe khác trên đường cao tốc trong ít nhất 2 giây.",
     "k": 10,
     "scenario": "Xe đi ngược chiều trên cao tốc"
   }
