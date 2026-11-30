@@ -2,7 +2,7 @@
   "schema": "day16-codex-v1",
   "group_id": "2A202604068",
   "track": "B",
-  "status": "draft",
+  "status": "completed",
   "protocol": {
     "pool": "kho-xe-nguoc-chieu-v1",
     "evaluation_unit": "clip",
