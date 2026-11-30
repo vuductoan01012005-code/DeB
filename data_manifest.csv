@@ -1,21 +1,21 @@
 sample_id,source_name,source_url,source_version,source_item_id,access_date,license_ref,rights_status,approved_use,rights_checked_on,rights_checked_by,share_allowed,transformations,checksum,role,group_id
-clip-01,VideoDashcamDemo,https://www.youtube.com/watch?v=demo01,v1,demo-01,2026-11-29,Giay-phep-mau,review,lab,2026-11-29,Thanh-vien-1,review,none,,pool,scene-01
-clip-02,VideoDashcamDemo,https://www.youtube.com/watch?v=demo02,v1,demo-02,2026-11-29,Giay-phep-mau,review,lab,2026-11-29,Thanh-vien-1,review,Cat-3-giay-dau,,pool,scene-01
-clip-03,KhoCCTV-So1,https://example.org/cctv/03,20260101,s1-0301,2026-11-29,Hop-dong-CCTV-demo,blocked,lab,2026-11-29,Thanh-vien-2,no,none,,excluded,scene-02
-clip-04,VideoTuQuay,https://example.org/local/clip-04,v1,local-04,2026-11-29,Tu-quay-co-dong-y,allowed,lab,2026-11-29,Thanh-vien-3,yes,none,,pool,scene-03
-clip-05,VideoDashcamDemo,https://www.youtube.com/watch?v=demo05,v1,demo-05,2026-11-29,Giay-phep-mau,review,lab,2026-11-29,Thanh-vien-1,review,none,,pool,scene-04
-clip-06,,,,,,,,,,,,,,pool,
-clip-07,,,,,,,,,,,,,,pool,
-clip-08,,,,,,,,,,,,,,pool,
-clip-09,,,,,,,,,,,,,,pool,
-clip-10,,,,,,,,,,,,,,pool,
-clip-11,,,,,,,,,,,,,,pool,
-clip-12,,,,,,,,,,,,,,pool,
-clip-13,,,,,,,,,,,,,,pool,
-clip-14,,,,,,,,,,,,,,pool,
-clip-15,,,,,,,,,,,,,,pool,
-clip-16,,,,,,,,,,,,,,pool,
-clip-17,,,,,,,,,,,,,,pool,
-clip-18,,,,,,,,,,,,,,pool,
-clip-19,,,,,,,,,,,,,,pool,
-clip-20,,,,,,,,,,,,,,pool,
+clip-01,The Standard,https://www.thestandard.com.hk/news/article/207600/Video-Bikers-driving-the-wrong-way-shocks-driver,2023-08-28,207600,2026-11-30,not_verified,review,online_viewing_only,pending,pending,review,none,not_calculated,pool,tuen_mun_2023
+clip-02,Dailymotion,https://www.dailymotion.com/video/x7taisw,unknown,x7taisw,2026-11-30,not_verified,review,online_viewing_only,pending,pending,review,none,not_calculated,pool,thailand_motorcycle_01
+clip-03,Dailymotion,https://www.dailymotion.com/video/x9ano2a,unknown,x9ano2a,2026-11-30,not_verified,review,online_viewing_only,pending,pending,review,none,not_calculated,pool,australia_motorcycle_01
+clip-04,Global News,https://globalnews.ca/video/4108908/dashcam-video-shows-car-driving-wrong-way-on-highway-99-before-crash,unknown,4108908,2026-11-30,not_verified,review,online_viewing_only,pending,pending,review,none,not_calculated,pool,highway_99_01
+clip-05,FOX 5 DC,https://www.fox5dc.com/video/942923,unknown,942923,2026-11-30,not_verified,review,online_viewing_only,pending,pending,review,none,not_calculated,pool,virginia_wrong_way_01
+clip-06,Aussiecams,https://www.aussiecams.com.au/,unknown,unknown,2026-11-30,not_verified,review,pending,pending,pending,review,none,not_calculated,excluded,unknown
+clip-07,Sky News,https://news.sky.com/story/car-filmed-driving-wrong-way-down-motorway-before-crash-in-staffordshire-10971931,unknown,10971931,2026-11-30,not_verified,review,online_viewing_only,pending,pending,review,none,not_calculated,pool,staffordshire_01
+clip-08,The Standard,https://www.thestandard.com.hk/news/article/346476/Video-Dashcam-captures-white-car-driving-against-traffic-on-Tuen-Mun-Road,unknown,346476,2026-11-30,not_verified,review,online_viewing_only,pending,pending,review,none,not_calculated,pool,tuen_mun_road_02
+clip-09,The Standard,https://www.thestandard.com.hk/social-buzz/article/344191/Video-Dashcam-captures-car-swerving-to-avoid-oncoming-vehicle-on-Clear-Water-Bay-Road,unknown,344191,2026-11-30,not_verified,review,online_viewing_only,pending,pending,review,none,not_calculated,pool,clear_water_bay_01
+clip-10,Malay Mail,https://www.malaymail.com/news/malaysia/2025/07/07/teen-rider-in-viral-wrong-way-video-surrenders-to-kedah-police-blames-nav-app-video/183071,2025-07-07,183071,2026-11-30,not_verified,review,online_viewing_only,pending,pending,review,none,not_calculated,pool,kedah_motorcycle_01
+clip-11,Getty Images,https://www.gettyimages.ie/detail/video/dashcam-footage-shows-the-shocking-moment-a-car-speeds-news-footage/2234845750,unknown,2234845750,2026-11-30,not_verified,review,online_viewing_only,pending,pending,review,none,not_calculated,pool,getty_wrong_way_01
+clip-12,ITV News,https://www.itv.com/news/westcountry/2024-08-29/motorist-driving-wrong-way-on-a30-caught-on-dashcam,2024-08-29,unknown,2026-11-30,not_verified,review,online_viewing_only,pending,pending,review,none,not_calculated,pool,a30_2024
+clip-13,WHDH,https://whdh.com/news/video-shows-wrong-way-car-driving-down-route-2-in-gardner-before-crashing-into-another-car/,unknown,unknown,2026-11-30,not_verified,review,online_viewing_only,pending,pending,review,none,not_calculated,pool,gardner_route2_01
+clip-14,WDRB,https://www.wdrbwave.com/video/2024/12/25/video-dashcam-shows-driver-driving-wrong-direction-i-65-north-bullitt-county/,2024-12-25,unknown,2026-11-30,not_verified,review,online_viewing_only,pending,pending,review,none,not_calculated,pool,bullitt_county_i65_01
+clip-15,ITV News,https://www.itv.com/news/granada/2016-01-20/watch-the-shocking-moment-a-car-is-caught-on-camera-driving-the-wrong-way-down-an-m62-slip-road,2016-01-20,unknown,2026-11-30,not_verified,review,online_viewing_only,pending,pending,review,none,not_calculated,pool,m62_2016
+clip-16,KSLA,https://www.ksla.com/video/2023/06/08/watch-wrong-way-driver-caught-dash-cam/,2023-06-08,unknown,2026-11-30,not_verified,review,online_viewing_only,pending,pending,review,none,not_calculated,pool,ksla_2023
+clip-17,CBS Miami,https://www.cbsnews.com/miami/video/caught-on-camera-suspected-dui-wrong-way-driver-arrested-in-st-petersburg/,unknown,unknown,2026-11-30,not_verified,review,online_viewing_only,pending,pending,review,none,not_calculated,pool,st_petersburg_01
+clip-18,6ABC,https://6abc.com/post/video-wrong-way-driver-crash-caught-on-dash-cam/2104128/,unknown,2104128,2026-11-30,not_verified,review,online_viewing_only,pending,pending,review,none,not_calculated,pool,6abc_wrong_way_01
+clip-19,CBS New York,https://www.cbsnews.com/newyork/news/wrong-way-driver-on-i-95-caught-on-dashcam-video/,unknown,unknown,2026-11-30,not_verified,review,online_viewing_only,pending,pending,review,none,not_calculated,pool,i95_01
+clip-20,NationalWorld,https://www.nationalworld.com/news/crime/video-peugeot-caught-on-camera-being-driven-wrong-way-on-a19-as-others-swerve-to-avoid-crash-police-appeal-4561441,unknown,4561441,2026-11-30,not_verified,review,online_viewing_only,pending,pending,review,none,not_calculated,pool,a19_peugeot_01
