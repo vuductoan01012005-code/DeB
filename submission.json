@@ -4,19 +4,20 @@
   "track": "B",
   "status": "draft",
   "protocol": {
-    "pool": "",
-    "evaluation_unit": "image_or_clip",
+    "pool": "kho-xe-nguoc-chieu-v1",
+    "evaluation_unit": "clip",
     "baseline": {
-      "name": "Lọc theo metadata",
+      "name": "Lọc file theo metadata",
       "seed": null
     },
     "proposed": {
-      "name": "Tìm theo mô tả",
+      "name": "Tìm theo mô tả: dùng CLIP text encoder với câu 'car driving against traffic on highway",
       "seed": null
     },
     "split_rule": "Chốt kho clip trước khi tìm.",
-    "verification_rule": "Xem từng ảnh và clip để xác minh xe đi ngược chiều trên cao tốc.",
-    "k": null,
+    "verification_rule": "Xem toàn bộ clip, xác nhận có xe di chuyển ngược hướng với các xe khác trên đường cao tốc trong ít nhất 2 giây.
+",
+    "k": 10,
     "scenario": "Xe đi ngược chiều trên cao tốc"
   }
 }
