@@ -1,7 +1,7 @@
 sample_id,source_name,source_url,source_version,source_item_id,access_date,license_ref,rights_status,approved_use,rights_checked_on,rights_checked_by,share_allowed,transformations,checksum,role,group_id
 clip-01,VideoDashcamDemo,https://www.youtube.com/watch?v=demo01,v1,demo-01,2026-11-29,Giay-phep-mau,review,lab,2026-11-29,Thanh-vien-1,review,none,,pool,scene-01
 clip-02,VideoDashcamDemo,https://www.youtube.com/watch?v=demo02,v1,demo-02,2026-11-29,Giay-phep-mau,review,lab,2026-11-29,Thanh-vien-1,review,Cat-3-giay-dau,,pool,scene-01
-clip-03,KhoCCTV-So1,https://example.org/cctv/03,20260101,s1-0301,2026-11-29,Hop-dong-CCTV-demo,blocked,lab,2026-11-29,Thanh-vien-2,no,none,,excluded,scene-02
+clip-03,KhoCCTV-So1,https://example.org/cctv/03,20260101,s1-0301,2026-11-29,Hop-dong-CCTV-demo,review,lab,2026-11-29,Thanh-vien-2,review,none,,pool,scene-02
 clip-04,VideoTuQuay,https://example.org/local/clip-04,v1,local-04,2026-11-29,Tu-quay-co-dong-y,allowed,lab,2026-11-29,Thanh-vien-3,yes,none,,pool,scene-03
 clip-05,VideoDashcamDemo,https://www.youtube.com/watch?v=demo05,v1,demo-05,2026-11-29,Giay-phep-mau,review,lab,2026-11-29,Thanh-vien-1,review,none,,pool,scene-04
 clip-06,,,,,,,,,,,,,,pool,
