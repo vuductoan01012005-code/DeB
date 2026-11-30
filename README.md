@@ -125,9 +125,9 @@ Kết quả ví dụ: precision@2 của đối chứng là **1/2 (50%)** và c�
 
 ### Demo và đóng góp (bản đã điền)
 
-- Demo: chạy colab_day16B.ipynb ô 1→4, chiếu ranking_debug.csv, giải thích ca sai clip-03 của baseline theo verification rule.
+- Demo: Chạy colab_day16B.ipynb ô 1→4, chiếu ranking_debug.csv, giải thích ca sai clip-03 của baseline theo verification rule.
 - Đóng góp:
 
-Nguyễn Thanh Sơn: phụ trách manifest/quyền, chạy notebook/phân tích điểm.
+Nguyễn Thanh Sơn - 2A202603318: Phụ trách manifest/quyền, chạy notebook/phân tích điểm.
 
-Vũ Đức Toàn : kiểm 20 clip/tính precision, viết báo cáo/kiểm định dạng.
+Vũ Đức Toàn- 2A202604068 : Kiểm 20 clip/tính precision, viết báo cáo/kiểm định dạng.
